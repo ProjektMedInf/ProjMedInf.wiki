@@ -27,3 +27,25 @@ hg clone -u unified https://bitbucket.org/hudson/magic-lantern
 3. Edit Makefile.user in magic-lantern
 
 Set Cross-Compiler Path
+
+
+NOTE: 
+
+If the following error occurs:
+
+`
+../Makefile.modules:79: recipe for target 'io_crypt.dep' failed
+make: *** [io_crypt.dep] Error 1
+`
+
+Change this line (note the "$$8")
+
+`
+$(call build,DEPENDS,$(READELF) -sW $< | $(GREP) GLOBAL | $(GREP) 00000000 | $(GREP) UND | $(AWK) "{printt \$$8;}" | sort > $@ && cd $(MODULES_DIR) && $(PYTHON) checkdep.py $(MODULE_NAME))
+`
+
+to match this (note the "$8")
+
+`
+$(call build,DEPENDS,$(READELF) -sW $< | $(GREP) GLOBAL | $(GREP) 00000000 | $(GREP) UND | $(AWK) "{printt \$8;}" | sort > $@ && cd $(MODULES_DIR) && $(PYTHON) checkdep.py $(MODULE_NAME))
+`
