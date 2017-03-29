@@ -51,3 +51,10 @@
         1. Smartphone Setup
         2. Chain
 4. Intel Edison
+    1. Put a whole PC between the mass storage and the Camera
+
+# Method
+* How?
+  * Prototyping
+  * Evaluation (comparison (performance, ...))
+* Sequence of TODOs
