@@ -22,7 +22,7 @@
 * Goal
   * To find a way which can evolve to a best practice
 
-# Expected Results
+# 2. Expected Results
 * General goal definition
 ### Ways
 1. ML - Software
@@ -53,7 +53,7 @@
 4. Intel Edison
     1. Put a whole PC between the mass storage and the Camera
 
-# Method
+# 3. Method
 * How?
   * Prototyping
   * Evaluation (comparison (performance, ...))
