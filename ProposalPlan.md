@@ -26,28 +26,28 @@
 * General goal definition
 ### Ways
 1. ML - Software
-  1. Known:
-    1. How does ML encryption work
-    2. Performance (Depending on the used Algorithm)
-    3. Plausible deniability
-  2. Created
-    1. Modul
-    2. Algorithm
+    1. Known:
+        1. How does ML encryption work
+        1. Performance (Depending on the used Algorithm)
+        1. Plausible deniability
+    1. Created
+        1. Modul
+        1. Algorithm
 2. SD-Card FPGA
-  1. Known:
-    1. How does FPDA-SD interface perform in a DSLR-Camera
-    2. Performance
-    3. Plausible deniability
-  2. Created
-    1. HW (SD-Card with FPGA)
-    2. Algorithm
+    1. Known:
+        1. How does FPDA-SD interface perform in a DSLR-Camera
+        1. Performance
+        1. Plausible deniability
+    1. Created
+        1. HW (SD-Card with FPGA)
+        1. Algorithm
 3. Smartphone + WiFi-SD
-  1. Known
-    1. How to transfer Images from DSLR to smartphones
-    2. How to delete
-    3. Performance
-    4. Plausible deniability
-  2. Created
-    1. Smartphone Setup
-    2. Chain
+    1. Known
+        1. How to transfer Images from DSLR to smartphones
+        1. How to delete
+        1. Performance
+        1. Plausible deniability
+    1. Created
+        1. Smartphone Setup
+        1. Chain
 4. Intel Edison
