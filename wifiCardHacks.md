@@ -2,3 +2,4 @@
 
 * [Eye-Fi hack](https://www.os3.nl/_media/2013-2014/courses/ot/connor_stavros.pdf)
 * [PQI AIRCard firmware hack Part3](https://lemoidului.wordpress.com/2013/03/06/linux-is-everywhere_pqi-aircard-partie-iii-les-mains-sous-le-capot/)
+* [Transcend hack (very detailed)](https://haxit.blogspot.co.at/2013/08/hacking-transcend-wifi-sd-cards.html)
