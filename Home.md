@@ -7,5 +7,7 @@ This wiki contains all necessary information about ProjMedInf This pages provide
   * [Magic Lantern Module Build](https://github.com/bgeVam/ProjMedInf/wiki/MLBuild)
 2. Seminar
   * [Proposal plan](https://github.com/bgeVam/ProjMedInf/wiki/ProposalPlan) 
-3. Know-How
+
+
+A. Know-How
   * [WiFi Card hacks](https://github.com/bgeVam/ProjMedInf/wiki/wifiCardHacks)
