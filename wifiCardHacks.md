@@ -8,3 +8,10 @@
 
 # Downloads
 * [PQI Firmware](http://www.pqigroup.com/driver_download.aspx?mnuid=1415&modid=166&driverId=249)
+
+# PQIAirCard Hacking
+
+Inserting the card in a notebook does not make the wifi network hosted by the card show up. The only way to get around this for now is to insert the card into the DSLR. This makes the wifi show up. Connecting to the network is possible without any password. A telnet session can be started with:
+`
+telnet
+´
