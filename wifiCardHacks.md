@@ -16,3 +16,11 @@ Inserting the card in a notebook does not make the wifi network hosted by the ca
     telnet 192.168.1.1
     
 Updating the card's firmware is possible with downloading the firmware from the above mentioned link.
+
+First we tested installing the firmware provided by Dmitry Grinberg provided [here](http://dmitry.gr/index.php?r=05.Projects&proj=15.%20Transcend%20WiFiSD). After placing the 4 files:
+ * image3
+ * initramfs3.gz
+ * mtd_jffs2.bin
+ * program.bin
+
+in the root folder of the mirco sd memory card, we inserted the wifi sd card in the camera and powered it on. Now we are able to discover a new network called WIFISDV1.6, which indicates that the update process is ongoing.
