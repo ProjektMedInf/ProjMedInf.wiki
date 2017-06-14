@@ -20,9 +20,6 @@ rm -rf cryptapult
 # Clone cryptapult
 git clone https://github.com/ProjektMedInf/cryptapult.git
 cd cryptapult
-# Small hack for gcc 4.4+
-# according to https://stackoverflow.com/questions/11888594/ignoring-return-values-in-c/13999461#13999461
-sed -i -e 's/write(cipher_fd, "", 1);/(void)(write(cipher_fd, "", 1)+1);/g' src/cryptapult/crypta.c
 # Compile
 libtoolize --force
 aclocal
