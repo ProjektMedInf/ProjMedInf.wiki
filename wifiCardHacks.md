@@ -9,6 +9,29 @@
 # Downloads
 * [PQI Firmware](http://www.pqigroup.com/driver_download.aspx?mnuid=1415&modid=166&driverId=249)
 
+# Compiling Cryptapult
+
+```
+#!/bin/bash
+# MAKE SURE libtool and libsodium-dev are installed!
+# Remove cryptapult
+rm -rf cryptapult
+
+# Clone cryptapult
+git clone https://github.com/ProjektMedInf/cryptapult.git
+cd cryptapult
+# Small hack for gcc 4.4+
+# according to https://stackoverflow.com/questions/11888594/ignoring-return-values-in-c/13999461#13999461
+sed -i -e 's/write(cipher_fd, "", 1);/(void)(write(cipher_fd, "", 1)+1);/g' src/cryptapult/crypta.c
+# Compile
+libtoolize --force
+aclocal
+autoheader
+automake --force-missing --add-missing
+autoconf
+CFLAGS=-O3 CPPFLAGS=-O3 ./configure --enable-static --enable-asm --host=arm-linux
+make
+```
 # PQIAirCard Hacking
 
 Inserting the card in a notebook does not make the wifi network hosted by the card show up. The only way to get around this for now is to insert the card into the DSLR. This makes the wifi show up. Connecting to the network is possible without any password. A telnet session can be started with:
