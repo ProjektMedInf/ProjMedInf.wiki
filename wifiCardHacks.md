@@ -80,3 +80,10 @@ NOTE: call "sync" bevor rebooting the sd card
 find out the IP address, that the router assigned to the card, and you are ready to go e.g.:
 
      ssh root@192.168.0.17
+
+
+## Files not refreshing on SD Card
+As described here:
+https://www.pitt-pladdy.com/blog/_20140202-083815_0000_Transcend_Wi-Fi_SD_Hacks_CF_adaptor_telnet_custom_upload_/
+
+this is a common issue. a script called "refresh_sd" is called to sync
